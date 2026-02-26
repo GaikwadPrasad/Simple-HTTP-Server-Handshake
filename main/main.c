@@ -9,8 +9,8 @@
 #include "esp_netif.h"
 #include "esp_http_server.h"
 
-#define WIFI_SSID      "PVG"
-#define WIFI_PASS      "123456789"
+#define WIFI_SSID      "YOUR_WIFI_NAME"
+#define WIFI_PASS      "YOUR WIFI PASSWORD"
 
 static const char *TAG = "HTTP_SERVER";
 
