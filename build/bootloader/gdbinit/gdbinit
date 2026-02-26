@@ -1,0 +1,2 @@
+source /home/prasad-gaikwad/esp-idf project/http-server/build/bootloader/gdbinit/symbols
+source /home/prasad-gaikwad/esp-idf project/http-server/build/bootloader/gdbinit/connect
